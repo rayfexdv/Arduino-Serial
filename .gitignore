@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Variables de entorno (Contienen credenciales sensibles)
+.env
+
+# VS Code / Editores
+.vscode/
+
+# Clangd / Lenguajes
+.clangd
+.cache/
